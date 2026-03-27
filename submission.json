@@ -1,0 +1,8 @@
+{
+  "prompt": "A Japanese Edo-period ukiyo-e woodblock print depicting a stylized pine tree that visually represents a machine learning decision tree classifier, c. 1800s. The pine tree's natural branches form the decision tree structure: the main trunk splits at organic forks, with small wooden signposts carved into the bark at each decision node showing simple questions in authentic Edo-period calligraphy like '葉は緑か？' (Are leaves green?). Branches split into 'はい' (yes) and 'いいえ' (no) paths, ending in leaf clusters labeled '花' (flower class), '果実' (fruit class), '枯れ' (withered class). Use flat unmodulated colors (indigo, safflower red, ochre, Prussian blue, muted greens), strong black ink outlines, no realistic shading or 3D perspective, dramatic diagonal composition with slight edge cropping. Background is subtle mist and distant hills. No modern geometric boxes, no straight flowchart lines, no Western letters, no digital fonts, no anachronisms.",
+  "model": "DALL·E 3",
+  "concept": "Decision tree",
+  "tradition_name": "Japanese Edo-period woodblock prints / ukiyo-e",
+  "tradition_period": "1603–1868",
+  "tradition_approach": "Organic tree branches form decision forks; authentic Edo calligraphy on bark signs; flat colors, strong outlines, flattened space—no modern boxes, Western letters, or digital fonts."
+}
